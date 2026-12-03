@@ -24,10 +24,10 @@ spec:
               optional: false
       resources:
         requests:
-          cpu: "4"
-          memory: "16Gi"
+          cpu: "3"
+          memory: "10Gi"
           ephemeral-storage: "8Gi"
         limits:
-          cpu: "4"
-          memory: "16Gi"
+          cpu: "3"
+          memory: "10Gi"
           ephemeral-storage: "8Gi"
