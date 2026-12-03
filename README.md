@@ -370,3 +370,6 @@ gcloud compute disks list
 gcloud container clusters list
 ```
 
+
+
+Despliegue práctica KServe en GKE (proyecto practica-kserve).
