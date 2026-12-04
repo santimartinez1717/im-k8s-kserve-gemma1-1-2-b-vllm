@@ -373,3 +373,4 @@ gcloud container clusters list
 
 
 Despliegue práctica KServe en GKE (proyecto practica-kserve).
+Despliegue hecho por Santiago - Fri Dec  4 09:30:09 CET 2026
